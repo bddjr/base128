@@ -63,12 +63,12 @@
     "base128jstl"
   ],
   "devDependencies": {
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "base128-ascii": "link:",
     "es-check": "^9.9.1",
     "node-addon-api": "^8.9.2",
     "node-api-headers": "^1.9.0",
-    "node-gyp": "^13.1.0",
+    "node-gyp": "^13.2.0",
     "typescript": "^6.0.3"
   }
 }
