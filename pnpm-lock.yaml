@@ -30,6 +30,30 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
+  npm/android-arm64: {}
+
+  npm/darwin-arm64: {}
+
+  npm/darwin-x64: {}
+
+  npm/freebsd-x64: {}
+
+  npm/linux-arm64-gnu: {}
+
+  npm/linux-arm64-musl: {}
+
+  npm/linux-ppc64-gnu: {}
+
+  npm/linux-x64-gnu: {}
+
+  npm/linux-x64-musl: {}
+
+  npm/openharmony-arm64: {}
+
+  npm/win32-arm64-msvc: {}
+
+  npm/win32-x64-msvc: {}
+
 packages:
 
   '@nodelib/fs.scandir@2.1.5':
@@ -194,8 +218,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  tar@8.1.8:
-    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
+  tar@8.2.3:
+    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
   tinyglobby@0.2.17:
@@ -336,7 +360,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.8
+      tar: 8.2.3
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -365,7 +389,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  tar@8.1.8: {}
+  tar@8.2.3: {}
 
   tinyglobby@0.2.17:
     dependencies:
